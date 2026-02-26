@@ -1,0 +1,26 @@
+<resources>
+    <string name="app_name">Écran de luxe</string>
+    <string name="name">Michelle Townsend</string>
+    <string name="email">mt@ourcompany.com</string>
+    <string name="extension">2253</string>
+    <string name="department">Conception</string>
+    <string name="supervisor">Gail Davers</string>
+    <string-array name="directReports">
+        <item>Kate Sacloff</item>
+        <item>Andrew Klein</item>
+        <item>Maria Ortega</item>
+        <item>Brent Stevenson</item>
+        <item>Daniel Cho</item>
+        <item>Jorge Gomez</item>
+    </string-array>
+    <string name="nameView">Nom</string>
+    <string name="emailView">Email</string>
+    <string name="emailAddressView">Adresse email</string>
+    <string name="extensionView">Extension</string>
+    <string name="departmentView">Département</string>
+    <string name="departmentNameView">Nom du département</string>
+    <string name="supervisorView">Superviseur</string>
+    <string name="supervisorNameView">Nom du superviseur</string>
+    <string name="directReportsView">Les subordonnés directs</string>
+
+</resources>

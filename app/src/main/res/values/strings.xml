@@ -1,3 +1,26 @@
 <resources>
     <string name="app_name">FancyScreen</string>
+    <string name="name">Michelle Townsend</string>
+    <string name="email">mt@ourcompany.com</string>
+    <string name="extension">2253</string>
+    <string name="department">Design</string>
+    <string name="supervisor">Gail Davers</string>
+    <string-array name="directReports">
+        <item>Kate Sacloff</item>
+        <item>Andrew Klein</item>
+        <item>Maria Ortega</item>
+        <item>Brent Stevenson</item>
+        <item>Daniel Cho</item>
+        <item>Jorge Gomez</item>
+    </string-array>
+    <string name="nameView">Name</string>
+    <string name="emailView">Email</string>
+    <string name="emailAddressView">Email Address</string>
+    <string name="extensionView">Extension</string>
+    <string name="departmentView">Department</string>
+    <string name="departmentNameView">Department Name</string>
+    <string name="supervisorView">Supervisor</string>
+    <string name="supervisorNameView">Supervisor\'s Name</string>
+    <string name="directReportsView">Direct Report\'s</string>
+
 </resources>
